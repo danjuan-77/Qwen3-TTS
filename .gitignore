@@ -25,3 +25,6 @@ env/
 
 *.wav
 *.log
+
+# third-party source code (large, not tracked)
+third_party/
